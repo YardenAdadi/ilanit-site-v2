@@ -111,7 +111,7 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
     <div class="wrap">
       <div class="head"><div class="eb">${esc(p.name)}</div><h2>${headHtml(p.head)}</h2><p>${esc(p.msg)}</p>
         ${p.award ? `<div class="badge">${icon('award')}זכתה בפרס החדשנות</div>` : ''}</div>
-      <div class="pbody">
+      <div class="pbody${p.trio === false ? ' solo' : ''}">
         <div class="pvis">
         ${p.kind === 'dash' ? `
           <div class="dash dash3">

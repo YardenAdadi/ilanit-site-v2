@@ -685,3 +685,5 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .rt-parties .rt-pl{border:0;background:none;color:#5b8a94;font-weight:600;padding-inline:0 4px}
 @media(max-width:700px){.rt-cols{grid-template-columns:1fr}.rt-branch{display:none}}
 .rt-col .sl{font-weight:800}.rt-col .sl.o{background:#def3f7;color:#1a6a78}.rt-col .sl.p{background:#fff1cc;color:#7a5600}.rt-col .sl.b{background:#ddeefa;color:#1f6fa0}
+.pbody.solo{grid-template-columns:1fr!important;max-width:1000px;margin-inline:auto}
+.pbody.solo .trio{display:none}

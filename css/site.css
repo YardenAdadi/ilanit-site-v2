@@ -728,3 +728,10 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card .n,#highlights .card.word .n,#highlights .card .n.he,#highlights .card .n.long{margin-top:14px!important;height:auto}
 #highlights .card h3{min-height:0!important;display:block;margin-top:6px!important}
 #highlights .card p{margin-top:6px!important}
+/* highlights: compact cards */
+#highlights .track{gap:14px}
+#highlights .card{padding:18px 22px 18px}
+#highlights .card .n,#highlights .card.word .n,#highlights .card .n.he,#highlights .card .n.long{margin-top:10px!important}
+#highlights .card h3{margin-top:4px!important;line-height:1.3!important}
+#highlights .card p{margin-top:4px!important;line-height:1.5!important}
+#highlights .card{min-height:0!important}

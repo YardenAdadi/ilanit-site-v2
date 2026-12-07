@@ -97,7 +97,6 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
         <div class="pvis">
         ${p.kind === 'dash' ? `
           <div class="dash dash3">
-            <div class="dbar"><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>
             <div id="dhub"></div>
           </div>` : `
           <div class="panel">
@@ -106,6 +105,7 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
           </div>`}
         </div>
         <div class="trio">
+          ${p.kind === 'dash' ? `<div class="future"><span class="fl">בתכנון עתידי</span><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>` : ''}
           <div><h3>${icon('spark')}האתגר</h3><p>${esc(p.challenge)}</p></div>
           <div><h3>${icon('bridge')}העשייה</h3>${p.actG ? `<div class="actg">${p.actG.map(g => `<div class="ag3"><h5>${icon(g.ic)}${esc(g.t)}</h5><ul>${g.i.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : `<ul>${p.action.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`}</div>
           <div class="imp"><h3>${icon('check')}ההשפעה</h3><p>${esc(p.impact)}</p>${p.iq ? `<blockquote class="iq"><p>"${esc(p.iq.q)}"</p><cite><b>${esc(p.iq.who)}</b>${esc(p.iq.role)}</cite></blockquote>` : ''}${p.award ? ph('פרטי פרס החדשנות', 'להשלמה: שם הפרס, השנה והגורם המעניק') : ''}</div>

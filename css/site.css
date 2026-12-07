@@ -648,3 +648,7 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .backhl.on{opacity:1;transform:none;pointer-events:auto}
 .backhl:hover{filter:brightness(1.05)}
 .vision .eb + .v{margin-top:14px}
+.trio .future{background:linear-gradient(135deg,#e8f6fb,#eaf4fb);border:1px solid #d7ecf6;box-shadow:none}
+.trio .future .fl{display:inline-block;font:700 13px/1 "Heebo",sans-serif;color:#fff;background:linear-gradient(90deg,#2bb5ad,#7cc8ef);padding:6px 12px;border-radius:999px;margin-bottom:10px}
+.trio .future h3{margin:0;color:#1a6f80;font-weight:900;font-size:clamp(19px,1.7vw,24px);line-height:1.25}
+.dash3 #dhub{padding-top:14px}

@@ -43,6 +43,24 @@ const art = (kind, mode = 'both') => {
     const rail = `<line x1="40" y1="270" x2="860" y2="270" stroke="url(#fg)" stroke-width="6" stroke-linecap="round" opacity=".25"/>`;
     return `<svg viewBox="0 0 900 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${aria}">${defs}<text x="880" y="62" text-anchor="end" font-family="Heebo" font-size="23" font-weight="800" fill="#1a7f8e">מסלול היישום הדיגיטלי של התיקון</text>${body}${rail}${T(450, 300, 'מרגע שנחקק התיקון: היערכות ויישום מיטביים במערכות האגף', 'font-size="16" font-weight="600" fill="#6e6e73"')}</svg>`;
   }
+  if (kind === 'future') {
+    const R = 'style="direction:rtl"';
+    const chip = (x, t) => `<rect x="${x - 52}" y="424" width="104" height="38" rx="19" fill="#fff" stroke="#2bb5ad" stroke-width="2"/>` + T(x, 449, t, `font-size="16" font-weight="700" fill="#1a6f80" ${R}`);
+    return `<svg viewBox="0 0 420 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="מערכת גש&quot;ר: קידום תהליכים לפיתוח מערכת חלופית לשמ&quot;ש">
+      <defs><linearGradient id="fug" x1="1" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2bb5ad"/><stop offset="1" stop-color="#7cc8ef"/></linearGradient></defs>
+      <rect x="80" y="40" width="260" height="92" rx="20" fill="#fff" stroke="#9fd3e6" stroke-width="2"/>
+      ${T(210, 74, 'היום', `font-size="14" font-weight="600" fill="#5b8a94" ${R}`)}
+      ${T(210, 106, 'מערכת שמ"ש', `font-size="24" font-weight="800" fill="#1d4a55" ${R}`)}
+      <line x1="210" y1="140" x2="210" y2="218" stroke="#2bb5ad" stroke-width="3" stroke-dasharray="6 6"/>
+      <path d="M200,208 L210,222 L220,208" fill="none" stroke="#2bb5ad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="226" y="164" width="150" height="30" rx="15" fill="#e8f6fb"/>${T(301, 184, 'קידום תהליכים', `font-size="14" font-weight="700" fill="#1a6f80" ${R}`)}
+      <rect x="50" y="232" width="320" height="156" rx="26" fill="url(#fug)"/>
+      <rect x="148" y="250" width="124" height="28" rx="14" fill="rgba(255,255,255,.25)"/>${T(210, 270, 'בתכנון עתידי', `font-size="14" font-weight="700" fill="#fff" ${R}`)}
+      ${T(210, 330, 'גש"ר', `font-size="46" font-weight="900" fill="#fff" ${R}`)}
+      ${T(210, 368, 'מערכת חלופית לשמ"ש', `font-size="18" font-weight="700" fill="#fff" ${R}`)}
+      ${chip(334, 'גישה')}${chip(210, 'שקיפות')}${chip(86, 'רציפות')}
+    </svg>`;
+  }
   if (kind === 'hub') {
     const R = 'style="direction:rtl"';
     const icDig = `<rect x="-15" y="-11" width="30" height="20" rx="3" fill="none" stroke="#7cc8ef" stroke-width="2.6"/><line x1="-7" y1="14" x2="7" y2="14" stroke="#7cc8ef" stroke-width="2.6" stroke-linecap="round"/><path d="M-6,-1 l4,4 l8,-8" fill="none" stroke="#2bb5ad" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -105,10 +123,10 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
           </div>`}
         </div>
         <div class="trio">
-          ${p.kind === 'dash' ? `<div class="future"><span class="fl">בתכנון עתידי</span><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>` : ''}
-          <div><h3>${icon('spark')}האתגר</h3><p>${esc(p.challenge)}</p></div>
+          ${p.future ? `<div class="future"><span class="fl">בתכנון עתידי</span><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>` : ''}
+          ${p.challenge ? `<div><h3>${icon('spark')}האתגר</h3><p>${esc(p.challenge)}</p></div>` : ''}
           <div><h3>${icon('bridge')}העשייה</h3>${p.actG ? `<div class="actg">${p.actG.map(g => `<div class="ag3"><h5>${icon(g.ic)}${esc(g.t)}</h5><ul>${g.i.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : `<ul>${p.action.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`}</div>
-          <div class="imp"><h3>${icon('check')}ההשפעה</h3><p>${esc(p.impact)}</p>${p.iq ? `<blockquote class="iq"><p>"${esc(p.iq.q)}"</p><cite><b>${esc(p.iq.who)}</b>${esc(p.iq.role)}</cite></blockquote>` : ''}${p.award ? ph('פרטי פרס החדשנות', 'להשלמה: שם הפרס, השנה והגורם המעניק') : ''}</div>
+          ${p.impact || p.iq || p.award ? `<div class="imp"><h3>${icon('check')}ההשפעה</h3>${p.impact ? `<p>${esc(p.impact)}</p>` : ''}${p.iq ? `<blockquote class="iq"><p>"${esc(p.iq.q)}"</p><cite><b>${esc(p.iq.who)}</b>${esc(p.iq.role)}</cite></blockquote>` : ''}${p.award ? ph('פרטי פרס החדשנות', 'להשלמה: שם הפרס, השנה והגורם המעניק') : ''}</div>` : ''}
         </div>
       </div>
       <div class="phs">${p.slots.map(s => ph(s)).join('')}</div>
@@ -131,7 +149,7 @@ const stc = t => t === 'בקידום' ? 'p' : t === 'שוטף' ? 'o' : 'b';
 const sOrd = t => ({'שוטף': 0, 'בקידום': 1}[t] ?? 2);
 const ops = D.items.filter(it => !it.g && !it.hide).map((it, i) => ({ ...it, ic: it.ic || dIcons[i] })).sort((a, b) => sOrd(a.s) - sOrd(b.s)), dev = D.items.filter(it => it.g === 'dev');
 $('#dhub').innerHTML = `
-  <div class="hub3"><div class="gcore">גש"ר<small>מערכת אחת</small></div><div class="hline"></div>
+  <div class="hub3"><div class="gcore">שגרה<small>ושוטף</small></div><div class="hline"></div>
     <div class="parties">${D.nodes.map(n => `<span>${esc(n.l)}</span>`).join('')}</div></div>
   <div class="cols3 min">
     <section class="c3m"><h4>ממשקים, תפעול ומענה לשטח</h4>
@@ -214,7 +232,7 @@ $$('#links a').forEach(a => a.addEventListener('click', () => { links.classList.
 const secIO = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { const id = e.target.id.startsWith('p-') ? 'projects' : e.target.id; $$('#links a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id)); }
 }), { rootMargin: '-45% 0px -50% 0px' });
-['highlights', 'p-law47', 'p-eleos', 'p-geshar', 'story', 'awards', 'dna', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
+['highlights', 'p-law47', 'p-eleos', 'p-routine', 'p-geshar', 'story', 'awards', 'dna', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
 
 const bigBtn = $('#bigBtn');
 const setBig = on => { document.documentElement.classList.toggle('big', on); bigBtn.setAttribute('aria-pressed', on); store.set('big2', on ? '1' : ''); };

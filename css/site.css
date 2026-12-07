@@ -718,3 +718,9 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card .n.xl{font-size:clamp(20px,1.75vw,26px)!important;letter-spacing:0}
 #highlights .card .n.ml{white-space:normal;line-height:1.08;display:block}
 #highlights .card .n,#highlights .card.word .n,#highlights .card .n.he,#highlights .card .n.long{font-size:clamp(30px,2.6vw,42px)!important}
+/* highlights: final uniform rhythm */
+#highlights .card{padding:24px 24px 26px}
+#highlights .card .ct{min-height:28px}
+#highlights .card .n,#highlights .card.word .n,#highlights .card .n.he,#highlights .card .n.long{margin-top:18px!important;line-height:1.1!important;height:1.1em}
+#highlights .card h3{font-size:18px!important;line-height:1.35!important;min-height:2.7em!important;display:flex;flex-direction:column;justify-content:flex-end;margin-top:10px!important}
+#highlights .card p{font-size:14.5px!important;line-height:1.6!important;margin-top:8px!important}

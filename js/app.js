@@ -267,14 +267,21 @@ if (!reduce && 'IntersectionObserver' in window) {
     const desk = innerWidth >= 1000 && innerHeight >= 500;
     const avail = innerHeight - 52 - 8;
     secs().forEach(s => {
+      /* headings stay at one uniform size: only the content under the heading is scaled */
+      const wrap = s.querySelector(':scope > .wrap') || s;
+      const parts = [...wrap.children].filter(c => !c.classList.contains('head') && !c.classList.contains('phs'));
       s.style.zoom = '';
+      parts.forEach(c => c.style.zoom = '');
       if (!desk) return;
       let z = 1;
-      for (let k = 0; k < 4; k++) {
+      for (let k = 0; k < 5; k++) {
         const h = s.getBoundingClientRect().height;
         if (h <= avail + 1) break;
-        z = Math.max(.45, z * avail / h);
-        s.style.zoom = z.toFixed(3);
+        const fixed = h - parts.reduce((a, c) => a + c.getBoundingClientRect().height, 0);
+        const flex = h - fixed;
+        if (flex <= 0) break;
+        z = Math.max(.45, z * Math.max(0, avail - fixed) / flex);
+        parts.forEach(c => c.style.zoom = z.toFixed(3));
       }
     });
   };

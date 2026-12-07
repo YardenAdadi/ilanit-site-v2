@@ -688,3 +688,23 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .pbody.solo{grid-template-columns:1fr!important;max-width:1000px;margin-inline:auto}
 .pbody.solo .trio{display:none}
 .rt-core,.rt-stem,.rt-branch,.rt-col .sl,.rt-parties{display:none!important}
+/* awards: plaque as a regular tile + ראש אגף award */
+@media(min-width:1000px){
+  .ag{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .aw.wide{grid-column:2 / span 3!important;grid-row:auto!important}
+  .aw.wide button{aspect-ratio:auto!important;flex:1;position:relative;min-height:0}
+  .aw.wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b1f3f}
+}
+@media(min-width:1000px){
+  .aw.wide{display:flex;flex-direction:column;min-height:0}
+  .aw.wide button{flex:1 1 0;height:auto;min-height:0;border-radius:22px;overflow:hidden}
+}
+@media(min-width:1000px){
+  #awards .ag .aw.wide button{aspect-ratio:auto!important;flex:1 1 0!important;position:relative!important;background:#0d1a3a}
+  #awards .ag .aw.wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+}
+@media(min-width:1000px){
+  #awards .ag .aw.wide button{overflow:hidden}
+  #awards .ag .aw.wide button::before{content:"";position:absolute;inset:-30px;background:url(../img/ceremony.jpg) center/cover;filter:blur(22px) brightness(.55) saturate(1.2)}
+  #awards .ag .aw.wide img{z-index:1}
+}

@@ -286,24 +286,23 @@ if (!reduce && 'IntersectionObserver' in window) {
   fit();
 })();
 
-/* ---------- back button: from a highlight card to its chapter and back ---------- */
+/* ---------- back button: after any in-page jump, return to where you came from ---------- */
 (() => {
   const btn = document.createElement('button');
   btn.className = 'backhl'; btn.type = 'button';
-  btn.innerHTML = '<span aria-hidden="true">→</span> חזרה לרגעים המרכזיים';
   document.body.appendChild(btn);
-  const hl = document.getElementById('highlights');
-  let armed = false;
-  document.getElementById('track').addEventListener('click', e => {
-    if (e.target.closest('a.cover')) { armed = true; setTimeout(() => btn.classList.add('on'), 500); }
+  let backY = null, ready = false;
+  const hide = () => { btn.classList.remove('on'); backY = null; ready = false; };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').length < 2) return;
+    const fromHero = a.closest('.hero'), fromHl = a.closest('#highlights');
+    if (fromHero || a.getAttribute('href') === '#top') { if (!fromHero) { hide(); return; } }
+    backY = fromHl ? document.getElementById('highlights').getBoundingClientRect().top + scrollY - 52 : fromHero ? 0 : scrollY;
+    btn.innerHTML = '<span aria-hidden="true">→</span> ' + (fromHl ? 'חזרה לרגעים המרכזיים' : fromHero ? 'חזרה למסך הראשי' : 'חזרה');
+    ready = false;
+    setTimeout(() => { if (backY !== null) { btn.classList.add('on'); ready = true; } }, 700);
   });
-  btn.addEventListener('click', () => {
-    btn.classList.remove('on'); armed = false;
-    scrollTo({ top: hl.getBoundingClientRect().top + scrollY - 52, behavior: 'smooth' });
-  });
-  addEventListener('scroll', () => {
-    if (!armed) return;
-    const r = hl.getBoundingClientRect();
-    if (r.bottom > 120 && r.top < innerHeight - 120) { btn.classList.remove('on'); armed = false; }
-  }, { passive: true });
+  btn.addEventListener('click', () => { const y = backY; hide(); scrollTo({ top: y, behavior: 'smooth' }); });
+  addEventListener('scroll', () => { if (ready && backY !== null && Math.abs(scrollY - backY) < 80) hide(); }, { passive: true });
 })();

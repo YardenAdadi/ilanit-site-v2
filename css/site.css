@@ -643,3 +643,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
   #awards .ag .aw:not(.main):not(.wide) button{max-height:44vh}
 }
 @media (min-width:700px){ #qrow > figure:last-child:nth-child(odd){grid-column:1/-1} }
+.card .ct + h3{margin-top:auto}

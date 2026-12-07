@@ -713,3 +713,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card .n,#highlights .card.word .n,#highlights .card .n.he,#highlights .card .n.long{font-size:clamp(34px,3vw,46px)!important;letter-spacing:-.02em;line-height:1.05;min-height:0;margin-top:20px}
 #highlights .card h3{min-height:2.6em;display:flex;align-items:flex-start;margin-top:12px!important}
 #highlights .card h3{min-height:0!important}#highlights .card p{margin-top:6px}
+#highlights .card .ct{flex-wrap:nowrap;gap:8px}#highlights .card .ct .y{flex:none}#highlights .card .ct .k{line-height:1.25;min-width:0}

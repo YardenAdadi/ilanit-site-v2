@@ -708,3 +708,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
   #awards .ag .aw.wide button::before{content:"";position:absolute;inset:-30px;background:url(../img/ceremony.jpg) center/cover;filter:blur(22px) brightness(.55) saturate(1.2)}
   #awards .ag .aw.wide img{z-index:1}
 }
+#highlights .card .n{white-space:nowrap}#highlights .card .n.long{font-size:clamp(30px,2.7vw,42px)}

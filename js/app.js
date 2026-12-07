@@ -57,7 +57,7 @@ const art = (kind, mode = 'both') => {
         T(x - 16, y - 3, t1, `font-size="13.5" font-weight="700" fill="#1d5a66" ${R}`) + T(x - 16, y + 16, t2, `font-size="13.5" font-weight="700" fill="#1d5a66" ${R}`); }).join('');
     return `<svg viewBox="0 0 420 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="המחשה: מערכת ELEOS, בשיתוף ובליווי הדיגיטל, מסייעת לעובדי השטח ומייעלת את הטיפול במשפחות השכולות">
       <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bb5ad"/><stop offset="1" stop-color="#7cc8ef"/></linearGradient></defs>
-      ${T(210, 26, 'מערכת אחת. שני עולמות.', `font-size="19" font-weight="800" fill="#1a7f8e" ${R}`)}
+      ${T(210, 26, 'מערכת אחת, שני עולמות.', `font-size="19" font-weight="800" fill="#1a7f8e" ${R}`)}
       ${card(316, 96, 'הדיגיטל', 'שותף ומלווה את התהליך', icDig, true)}
       ${card(104, 96, 'עובדי השטח', 'תיעוד הטיפול במשפחות', icPpl)}
       ${arr(290, 146, 240, 186, true)}${arr(130, 146, 180, 186)}

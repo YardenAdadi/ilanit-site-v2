@@ -107,7 +107,7 @@ const art = (kind, mode = 'both') => {
 /* ---------- product chapters ---------- */
 const headHtml = h => { let i = h.indexOf('. '); if (i < 0) i = h.indexOf(', '); return i < 0 ? esc(h) : `${esc(h.slice(0, i + 1))}<br><span class="gt">${esc(h.slice(i + 2))}</span>`; };
 $('#projects').innerHTML = S.projects.map((p, i) => `
-  <section class="sec chap ${i % 2 ? 'g' : ''}" id="p-${p.id}">
+  <section class="sec chap ${i % 2 ? '' : 'g'}" id="p-${p.id}">
     <div class="wrap">
       <div class="head"><div class="eb">${esc(p.name)}</div><h2>${headHtml(p.head)}</h2><p>${esc(p.msg)}</p>
         ${p.award ? `<div class="badge">${icon('award')}זכתה בפרס החדשנות</div>` : ''}</div>
@@ -232,7 +232,7 @@ $$('#links a').forEach(a => a.addEventListener('click', () => { links.classList.
 const secIO = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { const id = e.target.id.startsWith('p-') ? 'projects' : e.target.id; $$('#links a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id)); }
 }), { rootMargin: '-45% 0px -50% 0px' });
-['highlights', 'p-law47', 'p-eleos', 'p-routine', 'p-geshar', 'story', 'awards', 'dna', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
+['highlights', 'story', 'dna', 'p-law47', 'p-eleos', 'p-routine', 'p-geshar', 'awards', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
 
 const bigBtn = $('#bigBtn');
 const setBig = on => { document.documentElement.classList.toggle('big', on); bigBtn.setAttribute('aria-pressed', on); store.set('big2', on ? '1' : ''); };

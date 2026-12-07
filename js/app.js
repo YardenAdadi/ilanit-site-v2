@@ -87,7 +87,7 @@ const art = (kind, mode = 'both') => {
 };
 
 /* ---------- product chapters ---------- */
-const headHtml = h => { const i = h.indexOf('. '); return i < 0 ? esc(h) : `${esc(h.slice(0, i + 1))}<br><span class="gt">${esc(h.slice(i + 2))}</span>`; };
+const headHtml = h => { let i = h.indexOf('. '); if (i < 0) i = h.indexOf(', '); return i < 0 ? esc(h) : `${esc(h.slice(0, i + 1))}<br><span class="gt">${esc(h.slice(i + 2))}</span>`; };
 $('#projects').innerHTML = S.projects.map((p, i) => `
   <section class="sec chap ${i % 2 ? 'g' : ''}" id="p-${p.id}">
     <div class="wrap">

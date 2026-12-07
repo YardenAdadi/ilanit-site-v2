@@ -140,7 +140,7 @@ $$('.seg button').forEach(b => b.addEventListener('click', () => {
 
 /* ---------- highlights carousel ---------- */
 const track = $('#track');
-track.innerHTML = S.highlights.map(h => `<article class="card ${h.cls || ''}"><div class="ct"><span class="y">${esc(h.y)}</span><span class="k">${esc(h.k)}</span></div>${h.n ? `<div class="n ${/tealc|gold/.test(h.cls || '') ? '' : 'gt'}${/[\u0590-\u05FF]/.test(h.n) ? ' he' : ''}${h.n.length > 8 ? ' long' : ''}">${esc(h.n)}</div>` : ''}<h3>${esc(h.t)}</h3><p>${esc(h.p)}</p>${h.go ? `<a class="cover" href="${esc(h.go)}" aria-label="${esc(h.t)}"></a>` : ''}</article>`).join('');
+track.innerHTML = S.highlights.map(h => `<article class="card ${h.cls || ''}"><div class="ct"><span class="y">${esc(h.y)}</span><span class="k">${esc(h.k)}</span></div>${h.n ? `<div class="n ${/tealc|gold/.test(h.cls || '') ? '' : 'gt'}${/[\u0590-\u05FF]/.test(h.n) ? ' he' : ''}${h.n.length > 16 ? ' xl' : h.n.length > 8 ? ' long' : ''}">${esc(h.n)}</div>` : ''}${h.t ? `<h3>${esc(h.t)}</h3>` : ''}<p>${esc(h.p)}</p>${h.go ? `<a class="cover" href="${esc(h.go)}" aria-label="${esc(h.t)}"></a>` : ''}</article>`).join('');
 
 /* ---------- dashboard simulation ---------- */
 const D = S.dash;

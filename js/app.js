@@ -148,16 +148,22 @@ const dIcons = ['check', 'link', 'bridge', 'spark', 'screen', 'arrow', 'hands'];
 const stc = t => t === 'בקידום' ? 'p' : t === 'שוטף' ? 'o' : 'b';
 const sOrd = t => ({'שוטף': 0, 'בקידום': 1}[t] ?? 2);
 const ops = D.items.filter(it => !it.g && !it.hide).map((it, i) => ({ ...it, ic: it.ic || dIcons[i] })).sort((a, b) => sOrd(a.s) - sOrd(b.s)), dev = D.items.filter(it => it.g === 'dev');
+const opIc = { 'חיזוק הרציפות התפקודית': 'link', 'ממשק וסנכרון מידע מול צה"ל': 'bridge', 'דשבורדים ניהוליים': 'screen', 'ציוד קצה לעובדי השטח': 'hands' };
 $('#dhub').innerHTML = `
-  <div class="hub3"><div class="gcore">שגרה<small>ושוטף</small></div><div class="hline"></div>
-    <div class="parties">${D.nodes.map(n => `<span>${esc(n.l)}</span>`).join('')}</div></div>
-  <div class="cols3 min">
-    <section class="c3m"><h4>ממשקים, תפעול ומענה לשטח</h4>
-      ${[['שוטף', 'o'], ['בקידום', 'p'], [null, 'b']].map(([st, c]) => { const its = ops.filter(it => st ? it.s === st : !['שוטף', 'בקידום'].includes(it.s)); return its.length ? `<div class="sg"><span class="sl ${c}">${st || 'פיתוח ומענה'}</span><ul>${its.map(it => `<li>${esc(it.l)}</li>`).join('')}</ul></div>` : ''; }).join('')}
-    </section>
-    <section class="c3m dev"><h4>פיתוח מערכות לאגף</h4>
-      <div class="sg"><span class="sl b">בפיתוח</span><ul>${dev.map(it => `<li>${esc(it.l)}</li>`).join('')}</ul></div>
-    </section>
+  <div class="rt">
+    <div class="rt-core">שגרה<small>ושוטף</small></div>
+    <div class="rt-stem"></div><div class="rt-branch"></div>
+    <div class="rt-cols">
+      <section class="rt-col">
+        <header><span class="rt-hic">${icon('people')}</span><h4>ממשקים, תפעול ומענה לשטח</h4></header>
+        <ul>${ops.map(it => `<li><span class="rt-ic">${icon(opIc[it.l] || 'check')}</span><span class="rt-t">${esc(it.l)}</span><span class="sl ${stc(it.s)}">${esc(it.s)}</span></li>`).join('')}</ul>
+      </section>
+      <section class="rt-col dev">
+        <header><span class="rt-hic">${icon('spark')}</span><h4>פיתוח מערכות לאגף</h4><span class="sl b">בפיתוח</span></header>
+        <ul>${dev.map(it => `<li><span class="rt-ic">${icon(it.ic || 'screen')}</span><span class="rt-t">${esc(it.l)}</span></li>`).join('')}</ul>
+      </section>
+    </div>
+    <div class="rt-parties"><span class="rt-pl">בעבודה מול</span>${D.nodes.map(n => `<span>${esc(n.l)}</span>`).join('')}</div>
   </div>`;
 
 /* ---------- journey ---------- */

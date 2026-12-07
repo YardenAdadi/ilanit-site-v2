@@ -647,3 +647,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .backhl{position:fixed;bottom:24px;right:24px;z-index:60;display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(90deg,#2bb5ad,#7cc8ef);color:#fff;font:700 15px/1 "Heebo",sans-serif;box-shadow:0 8px 24px rgba(26,111,128,.28);cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
 .backhl.on{opacity:1;transform:none;pointer-events:auto}
 .backhl:hover{filter:brightness(1.05)}
+.vision .eb + .v{margin-top:14px}

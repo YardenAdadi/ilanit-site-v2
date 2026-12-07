@@ -18,7 +18,7 @@ const lbList = S.awards.map(a => ({ src: a.img, cap: `${a.title}. ${a.sub}` }));
 /* ---------- big feature graphics (viewBox 900x394) ---------- */
 const art = (kind, mode = 'both') => {
   if (kind === 'flow') {
-    const steps = [['כניסת התיקון', 'לתוקף'], ['היערכות', 'ותכנון'], ['יישום במערכות', 'המידע'], ['אוטומציה לחלק', 'מההטבות'], ['העברת התשלומים', 'במועד']];
+    const steps = [['כניסת החוק', 'לתוקף'], ['היערכות', 'ותכנון'], ['יישום במערכות', 'המידע'], ['אוטומציה לחלק', 'מההטבות'], ['העברת התשלומים', 'במועד']];
     const aria = 'המחשה: מסלול יישום תיקון 47 במערכות הדיגיטל';
     const defs = `<defs><linearGradient id="fg" x1="1" x2="0"><stop offset="0" stop-color="#7cc8ef"/><stop offset="1" stop-color="#2bb5ad"/></linearGradient></defs>`;
     const txt = (x, y, lines, color) => lines.map((l, k) => T(x, y + 6 + (k - (lines.length - 1) / 2) * 22, l, `font-size="17.5" font-weight="700" fill="${color}"`)).join('');
@@ -30,7 +30,7 @@ const art = (kind, mode = 'both') => {
       const body = steps.map((st, i) => {
         const last = i === steps.length - 1, y = ys[i];
         const arrow = last ? '' : `<line x1="${x}" y1="${y + H / 2 + 2}" x2="${x}" y2="${ys[i + 1] - H / 2 - 10}" stroke="#2bb5ad" stroke-width="3"/><path d="M${x - 7},${ys[i + 1] - H / 2 - 12} L${x},${ys[i + 1] - H / 2 - 2} L${x + 7},${ys[i + 1] - H / 2 - 12}" fill="none" stroke="#2bb5ad" stroke-width="3" stroke-linecap="round"/>`;
-        return arrow + `<rect x="${x - W / 2}" y="${y - H / 2}" width="${W}" height="${H}" rx="16" fill="${last ? '#2bb5ad' : '#fff'}" stroke="#2bb5ad" stroke-width="2"/>` + txt(x, y, [st.join(' ')], last ? '#fff' : '#1d5a66') + badge(x + W / 2 - 2, y - H / 2 + 2, i, last);
+        return arrow + `<rect x="${x - W / 2}" y="${y - H / 2}" width="${W}" height="${H}" rx="16" fill="${last ? '#2bb5ad' : '#fff'}" stroke="#2bb5ad" stroke-width="2"/>` + (i === 0 ? T(x, y - 1, st.join(' '), 'font-size="17.5" font-weight="700" fill="#1d5a66"') + T(x, y + 19, 'תיקון 47 לחוק משפחות חיילים שנספו במערכה', 'font-size="13" font-weight="600" fill="#4a7c86"') : txt(x, y, [st.join(' ')], last ? '#fff' : '#1d5a66')) + badge(x + W / 2 - 2, y - H / 2 + 2, i, last);
       }).join('');
       return `<svg viewBox="0 0 420 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${aria}">${defs}${T(210, 26, 'מסלול היישום הדיגיטלי', 'font-size="20" font-weight="800" fill="#1a7f8e"')}${body}</svg>`;
     }
@@ -107,7 +107,7 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
         </div>
         <div class="trio">
           <div><h3>${icon('spark')}האתגר</h3><p>${esc(p.challenge)}</p></div>
-          <div><h3>${icon('bridge')}מה אילנית עשתה</h3>${p.actG ? `<div class="actg">${p.actG.map(g => `<div class="ag3"><h5>${icon(g.ic)}${esc(g.t)}</h5><ul>${g.i.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : `<ul>${p.action.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`}</div>
+          <div><h3>${icon('bridge')}העשייה</h3>${p.actG ? `<div class="actg">${p.actG.map(g => `<div class="ag3"><h5>${icon(g.ic)}${esc(g.t)}</h5><ul>${g.i.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : `<ul>${p.action.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`}</div>
           <div class="imp"><h3>${icon('check')}ההשפעה</h3><p>${esc(p.impact)}</p>${p.iq ? `<blockquote class="iq"><p>"${esc(p.iq.q)}"</p><cite><b>${esc(p.iq.who)}</b>${esc(p.iq.role)}</cite></blockquote>` : ''}${p.award ? ph('פרטי פרס החדשנות', 'להשלמה: שם הפרס, השנה והגורם המעניק') : ''}</div>
         </div>
       </div>
@@ -131,7 +131,7 @@ const stc = t => t === 'בקידום' ? 'p' : t === 'שוטף' ? 'o' : 'b';
 const sOrd = t => ({'שוטף': 0, 'בקידום': 1}[t] ?? 2);
 const ops = D.items.filter(it => !it.g && !it.hide).map((it, i) => ({ ...it, ic: it.ic || dIcons[i] })).sort((a, b) => sOrd(a.s) - sOrd(b.s)), dev = D.items.filter(it => it.g === 'dev');
 $('#dhub').innerHTML = `
-  <div class="hub3"><div class="gcore">גש"ר<small>מרכז אחד</small></div><div class="hline"></div>
+  <div class="hub3"><div class="gcore">גש"ר<small>מערכת אחת</small></div><div class="hline"></div>
     <div class="parties">${D.nodes.map(n => `<span>${esc(n.l)}</span>`).join('')}</div></div>
   <div class="cols3 min">
     <section class="c3m"><h4>ממשקים, תפעול ומענה לשטח</h4>
@@ -260,4 +260,26 @@ if (!reduce && 'IntersectionObserver' in window) {
   document.querySelectorAll('img').forEach(i => i.complete || i.addEventListener('load', later, { once: true }));
   if (document.fonts) document.fonts.ready.then(fit);
   fit();
+})();
+
+/* ---------- back button: from a highlight card to its chapter and back ---------- */
+(() => {
+  const btn = document.createElement('button');
+  btn.className = 'backhl'; btn.type = 'button';
+  btn.innerHTML = '<span aria-hidden="true">→</span> חזרה לרגעים המרכזיים';
+  document.body.appendChild(btn);
+  const hl = document.getElementById('highlights');
+  let armed = false;
+  document.getElementById('track').addEventListener('click', e => {
+    if (e.target.closest('a.cover')) { armed = true; setTimeout(() => btn.classList.add('on'), 500); }
+  });
+  btn.addEventListener('click', () => {
+    btn.classList.remove('on'); armed = false;
+    scrollTo({ top: hl.getBoundingClientRect().top + scrollY - 52, behavior: 'smooth' });
+  });
+  addEventListener('scroll', () => {
+    if (!armed) return;
+    const r = hl.getBoundingClientRect();
+    if (r.bottom > 120 && r.top < innerHeight - 120) { btn.classList.remove('on'); armed = false; }
+  }, { passive: true });
 })();

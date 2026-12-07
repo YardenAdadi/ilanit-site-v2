@@ -121,7 +121,7 @@ window.SITE = {
       { l: 'חיזוק הרציפות התפקודית', s: 'שוטף', links: ['agaf', 'idf', 'field'] },
       { l: 'דשבורדים ניהוליים', s: 'פיתוח והנגשה', links: ['mgmt', 'sys'] },
       { hide: true, l: 'תוכנית ט"ד', s: 'בקידום', links: ['agaf', 'mgmt'] },
-      { l: 'הטמעת מערכת KMS', s: 'הטמעה', ic: 'check', links: ['agaf', 'sys'] },
+      { l: 'יישום והטמעת מערכת KMS', s: 'הטמעה', ic: 'check', links: ['agaf', 'sys'] },
       { l: 'ציוד קצה לעובדי השטח', s: 'מענה מהיר', links: ['field', 'agaf'] },
       { l: 'מערכת תיק בית עלמין', s: 'פיתוח', g: 'dev', ic: 'heart', links: ['agaf', 'sys'] },
       { l: 'אתר להיכל הזיכרון', s: 'פיתוח', g: 'dev', ic: 'screen', links: ['agaf', 'sys'] },

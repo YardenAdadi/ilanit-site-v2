@@ -268,8 +268,8 @@ if (!reduce && 'IntersectionObserver' in window) {
     const avail = innerHeight - 52 - 8;
     secs().forEach(s => {
       /* headings stay at one uniform size: only the content under the heading is scaled */
-      const wrap = s.querySelector(':scope > .wrap') || s;
-      const parts = [...wrap.children].filter(c => !c.classList.contains('head') && !c.classList.contains('phs'));
+      const wraps = [...s.querySelectorAll(':scope > .wrap')];
+      const parts = (wraps.length ? wraps : [s]).flatMap(w => [...w.children]).filter(c => !c.classList.contains('head') && !c.classList.contains('phs') && c.tagName !== 'H2');
       s.style.zoom = '';
       parts.forEach(c => c.style.zoom = '');
       if (!desk) return;

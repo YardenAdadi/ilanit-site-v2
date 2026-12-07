@@ -716,3 +716,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card .ct{flex-wrap:nowrap;gap:8px}#highlights .card .ct .y{flex:none}#highlights .card .ct .k{line-height:1.25;min-width:0}
 #highlights .card .n.xl{font-size:clamp(24px,2.1vw,32px)!important;white-space:normal;line-height:1.15;margin-bottom:6px}
 #highlights .card .n.xl{font-size:clamp(20px,1.75vw,26px)!important;letter-spacing:0}
+#highlights .card .n.ml{white-space:normal;line-height:1.08;display:block}

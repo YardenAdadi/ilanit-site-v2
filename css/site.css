@@ -659,3 +659,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card .n,#highlights .card.word .n{margin-top:22px;padding-top:0;min-height:1.05em;display:flex;align-items:flex-end}
 #highlights .card h3{margin-top:10px}
 #highlights .card .ct + h3{margin-top:22px}
+#highlights .card .n.he{font-size:clamp(38px,3.5vw,52px);letter-spacing:-.01em}

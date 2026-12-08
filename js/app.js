@@ -117,8 +117,7 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
           <div class="rmap">${p.plans.map(pl => `
             <article class="rm-card">
               <header><span class="rt-hic">${icon(pl.ic)}</span><div><h4>${esc(pl.t)}</h4>${pl.sub ? `<small>${esc(pl.sub)}</small>` : ''}</div></header>
-              <p class="rm-lead">${esc(pl.lead)}</p>
-              ${pl.intro ? `<p class="rm-intro">${esc(pl.intro)}</p>` : ''}
+              <div class="rm-txt"><p class="rm-lead">${esc(pl.lead)}</p>${pl.intro ? `<p class="rm-intro">${esc(pl.intro)}</p>` : ''}</div>
               <ol>${pl.steps.map((st, k) => `<li><span class="rm-n">${k + 1}</span><span><b>${esc(st[0])}</b>${st[1] ? `<em>${esc(st[1])}</em>` : ''}</span></li>`).join('')}</ol>
               ${pl.close ? `<p class="rm-close">${esc(pl.close)}</p>` : ''}
             </article>`).join('')}

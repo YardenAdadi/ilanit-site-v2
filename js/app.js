@@ -193,8 +193,8 @@ showTl(0);
 
 /* ---------- awards ---------- */
 const A = S.awards;
-$('#ag').innerHTML = A.map((a, i) => `<figure class="aw ${a.feature ? 'main' : ''} ${a.wide ? 'wide' : ''} rv"><button data-lb="${i}" aria-label="הגדלה: ${esc(a.title)}"><img src="${esc(a.img)}" alt="${esc(a.title)}" loading="lazy"></button><figcaption>${a.feature ? `<span class="gk">${icon('award')}פרס המנכ"ל לחדשנות</span>` : ''}<b>${esc(a.title)}</b><span>${esc(a.sub)}</span></figcaption></figure>`).join('');
-$('#gslots').innerHTML = S.gallerySlots.map(s => ph(s)).join('');
+if ($('#ag')) $('#ag').innerHTML = A.map((a, i) => `<figure class="aw ${a.feature ? 'main' : ''} ${a.wide ? 'wide' : ''} rv"><button data-lb="${i}" aria-label="הגדלה: ${esc(a.title)}"><img src="${esc(a.img)}" alt="${esc(a.title)}" loading="lazy"></button><figcaption>${a.feature ? `<span class="gk">${icon('award')}פרס המנכ"ל לחדשנות</span>` : ''}<b>${esc(a.title)}</b><span>${esc(a.sub)}</span></figcaption></figure>`).join('');
+if ($('#gslots')) $('#gslots').innerHTML = S.gallerySlots.map(s => ph(s)).join('');
 
 /* ---------- 360 anchors ---------- */
 $('#ring').insertAdjacentHTML('beforeend', S.anchors.map((a, i) => `<button class="anc" aria-pressed="false" data-a="${i}">${icon(a.icon)}${esc(a.name)}</button>`).join(''));
@@ -246,7 +246,7 @@ $$('#links a').forEach(a => a.addEventListener('click', () => { links.classList.
 const secIO = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { const id = e.target.id.startsWith('p-') ? 'projects' : e.target.id; $$('#links a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id)); }
 }), { rootMargin: '-45% 0px -50% 0px' });
-['highlights', 'story', 'dna', 'p-law47', 'p-eleos', 'p-routine', 'p-geshar', 'awards', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
+['highlights', 'story', 'dna', 'p-law47', 'p-eleos', 'p-routine', 'p-geshar', 'beyond', 'voices', 'vision'].forEach(id => secIO.observe(document.getElementById(id)));
 
 const bigBtn = $('#bigBtn');
 const setBig = on => { document.documentElement.classList.toggle('big', on); bigBtn.setAttribute('aria-pressed', on); store.set('big2', on ? '1' : ''); };

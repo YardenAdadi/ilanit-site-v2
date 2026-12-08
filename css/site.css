@@ -705,7 +705,7 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 }
 @media(min-width:1000px){
   #awards .ag .aw.wide button{overflow:hidden}
-  #awards .ag .aw.wide button::before{content:"";position:absolute;inset:-30px;background:url(../img/ceremony.jpg) center/cover;filter:blur(22px) brightness(.55) saturate(1.2)}
+  #awards .ag .aw.wide button::before{content:"";position:absolute;inset:-30px;background:none;filter:blur(22px) brightness(.55) saturate(1.2)}
   #awards .ag .aw.wide img{z-index:1}
 }
 #highlights .card .n{white-space:nowrap}#highlights .card .n.long{font-size:clamp(30px,2.7vw,42px)}
@@ -793,3 +793,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
   #awards .ag .aw.wide img{object-fit:cover!important;object-position:center 60%}
 }
 @media (min-width:1000px){#awards .ag .aw.wide img{object-position:center 38%!important}}
+@media (min-width:1000px){#highlights .track{grid-template-columns:repeat(8,minmax(0,1fr))!important}#highlights .track .card{grid-column:span 2}#highlights .track .card:nth-child(5){grid-column:2 / span 2}}

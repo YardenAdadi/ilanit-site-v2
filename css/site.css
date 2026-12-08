@@ -735,3 +735,18 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 #highlights .card h3{margin-top:4px!important;line-height:1.3!important}
 #highlights .card p{margin-top:4px!important;line-height:1.5!important}
 #highlights .card{min-height:0!important}
+/* future roadmap chapter */
+.rmap{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:1160px;margin-inline:auto}
+.rm-card{background:#fff;border:1px solid #d6edf4;border-radius:24px;padding:26px 28px;box-shadow:0 10px 30px rgba(20,90,110,.06);display:flex;flex-direction:column;gap:12px;text-align:right}
+.rm-card header{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #e6f1f5}
+.rm-card header h4{font-size:22px;font-weight:800;color:#15707f;margin:0}
+.rm-card header small{display:block;font-size:14px;font-weight:600;color:#5b8a94;margin-top:2px}
+.rm-lead{font-size:16px;line-height:1.6;color:#1d1d1f;font-weight:600;margin:0}
+.rm-intro{font-size:15px;color:#555;margin:0}
+.rm-card ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.rm-card li{display:flex;gap:12px;align-items:flex-start;background:#f5fafc;border-radius:14px;padding:11px 14px}
+.rm-n{flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#2bb5ad,#7cc8ef);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.rm-card li b{display:block;font-size:16px;color:#1d4a55;line-height:1.35}
+.rm-card li em{display:block;font-style:normal;font-size:14px;color:#6e6e73;line-height:1.45;margin-top:2px}
+.rm-close{margin:4px 0 0;font-size:16px;font-weight:800;color:#15707f}
+@media (max-width:860px){.rmap{grid-template-columns:1fr}}

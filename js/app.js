@@ -109,11 +109,20 @@ const headHtml = h => { let i = h.indexOf('. '); if (i < 0) i = h.indexOf(', ');
 $('#projects').innerHTML = S.projects.map((p, i) => `
   <section class="sec chap ${i % 2 ? '' : 'g'}" id="p-${p.id}">
     <div class="wrap">
-      <div class="head"><div class="eb">${esc(p.name)}</div><h2>${headHtml(p.head)}</h2><p>${esc(p.msg)}</p>
+      <div class="head"><div class="eb">${esc(p.name)}</div><h2>${headHtml(p.head)}</h2>${p.msg ? `<p>${esc(p.msg)}</p>` : ''}
         ${p.award ? `<div class="badge">${icon('award')}זכתה בפרס החדשנות</div>` : ''}</div>
       <div class="pbody${p.trio === false ? ' solo' : ''}">
         <div class="pvis">
-        ${p.kind === 'dash' ? `
+        ${p.kind === 'roadmap' ? `
+          <div class="rmap">${p.plans.map(pl => `
+            <article class="rm-card">
+              <header><span class="rt-hic">${icon(pl.ic)}</span><div><h4>${esc(pl.t)}</h4>${pl.sub ? `<small>${esc(pl.sub)}</small>` : ''}</div></header>
+              <p class="rm-lead">${esc(pl.lead)}</p>
+              ${pl.intro ? `<p class="rm-intro">${esc(pl.intro)}</p>` : ''}
+              <ol>${pl.steps.map((st, k) => `<li><span class="rm-n">${k + 1}</span><span><b>${esc(st[0])}</b>${st[1] ? `<em>${esc(st[1])}</em>` : ''}</span></li>`).join('')}</ol>
+              ${pl.close ? `<p class="rm-close">${esc(pl.close)}</p>` : ''}
+            </article>`).join('')}
+          </div>` : p.kind === 'dash' ? `
           <div class="dash dash3">
             <div id="dhub"></div>
           </div>` : `
@@ -123,7 +132,7 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
           </div>`}
         </div>
         <div class="trio">
-          ${p.future ? `<div class="future"><span class="fl">בתכנון עתידי</span><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>` : ''}
+          ${p.future && p.kind !== 'roadmap' ? `<div class="future"><span class="fl">בתכנון עתידי</span><h3>קידום תהליכים לפיתוח מערכת חלופית לשמ"ש</h3></div>` : ''}
           ${p.challenge ? `<div><h3>${icon('spark')}האתגר</h3><p>${esc(p.challenge)}</p></div>` : ''}
           <div><h3>${icon('bridge')}העשייה</h3>${p.actG ? `<div class="actg">${p.actG.map(g => `<div class="ag3"><h5>${icon(g.ic)}${esc(g.t)}</h5><ul>${g.i.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : `<ul>${p.action.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`}</div>
           ${p.impact || p.iq || p.award ? `<div class="imp"><h3>${icon('check')}ההשפעה</h3>${p.impact ? `<p>${esc(p.impact)}</p>` : ''}${p.iq ? `<blockquote class="iq"><p>"${esc(p.iq.q)}"</p><cite><b>${esc(p.iq.who)}</b>${esc(p.iq.role)}</cite></blockquote>` : ''}${p.award ? ph('פרטי פרס החדשנות', 'להשלמה: שם הפרס, השנה והגורם המעניק') : ''}</div>` : ''}

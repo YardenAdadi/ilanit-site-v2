@@ -780,3 +780,5 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .rm-card li b{font-size:15.5px!important}
 .rm-card li em{font-size:13.5px!important;margin-top:1px!important}
 @media (max-width:860px){.rmap{grid-template-rows:none;gap:18px}.rm-card{grid-row:auto;grid-template-rows:none}}
+.rm-card header{align-items:flex-start!important}
+.rm-txt{justify-content:center}

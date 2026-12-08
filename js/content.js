@@ -126,7 +126,8 @@ window.SITE = {
       { l: 'מערכת תיק בית עלמין', s: 'פיתוח', g: 'dev', ic: 'heart', links: ['agaf', 'sys'] },
       { l: 'אתר להיכל הזיכרון', s: 'פיתוח', g: 'dev', ic: 'screen', links: ['agaf', 'sys'] },
       { l: 'אזור אישי חדש למשפחות שכולות', s: 'פיתוח', g: 'dev', ic: 'people', links: ['agaf', 'sys'] },
-      { l: 'אתר ליחידת המוזיאונים', s: 'פיתוח', g: 'dev', ic: 'image', links: ['agaf', 'sys'] }
+      { l: 'אתר ליחידת המוזיאונים', s: 'פיתוח', g: 'dev', ic: 'image', links: ['agaf', 'sys'] },
+      { l: 'שמירה על רציפות תפקודית', s: 'פיתוח', g: 'dev', ic: 'link', links: ['agaf', 'sys'] }
     ]
   },
 

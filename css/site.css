@@ -767,3 +767,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .rm-link span{width:3px;height:100%;background:repeating-linear-gradient(#2bb5ad 0 6px,transparent 6px 12px)}
 .rm-link::after{content:"";position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);border:8px solid transparent;border-top:10px solid #2bb5ad;border-bottom:0}
 @media (max-width:860px){.rmap.v .rm-card{grid-template-columns:1fr;grid-template-areas:"hd" "lead" "intro" "steps" "close"}.rmap.v .rm-card ol{flex-direction:column}.rm-arr{width:2px;height:16px;margin:2px auto}.rm-arr::before{left:-5px;top:auto;bottom:-1px;border:6px solid transparent;border-top:8px solid #2bb5ad;border-bottom:0}}
+.rm-intro{font-size:16px!important;line-height:1.6;color:#1d1d1f!important;font-weight:600}

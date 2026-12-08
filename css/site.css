@@ -792,3 +792,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
   #awards .ag .aw.wide button::before{display:none}
   #awards .ag .aw.wide img{object-fit:cover!important;object-position:center 60%}
 }
+@media (min-width:1000px){#awards .ag .aw.wide img{object-position:center 38%!important}}

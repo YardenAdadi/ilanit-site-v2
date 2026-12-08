@@ -148,7 +148,7 @@ const dIcons = ['check', 'link', 'bridge', 'spark', 'screen', 'arrow', 'hands'];
 const stc = t => t === 'בקידום' ? 'p' : t === 'שוטף' ? 'o' : 'b';
 const sOrd = t => ({'שוטף': 0, 'בקידום': 1}[t] ?? 2);
 const ops = D.items.filter(it => !it.g && !it.hide).map((it, i) => ({ ...it, ic: it.ic || dIcons[i] })).sort((a, b) => sOrd(a.s) - sOrd(b.s)), dev = D.items.filter(it => it.g === 'dev');
-const opIc = { 'חיזוק הרציפות התפקודית': 'link', 'ממשק וסנכרון מידע מול צה"ל': 'bridge', 'דשבורדים ניהוליים': 'screen', 'ציוד קצה לעובדי השטח': 'hands' };
+const opIc = { 'שמירה על הרציפות התפקודית': 'link', 'ממשק וסנכרון מידע מול צה"ל': 'bridge', 'דשבורדים ניהוליים': 'screen', 'ציוד קצה לעובדי השטח': 'hands' };
 $('#dhub').innerHTML = `
   <div class="rt">
     <div class="rt-core">שגרה<small>ושוטף</small></div>

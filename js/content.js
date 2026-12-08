@@ -118,7 +118,7 @@ window.SITE = {
     items: [
       { hide: true, l: 'ניהול משימות ופרויקטים', s: 'שוטף', links: ['agaf', 'mgmt'] },
       { l: 'ממשק וסנכרון מידע מול צה"ל', s: 'בקידום', links: ['idf', 'sys', 'agaf'] },
-      { l: 'חיזוק הרציפות התפקודית', s: 'שוטף', links: ['agaf', 'idf', 'field'] },
+      { l: 'שמירה על הרציפות התפקודית', s: 'שוטף', links: ['agaf', 'idf', 'field'] },
       { l: 'דשבורדים ניהוליים', s: 'פיתוח והנגשה', links: ['mgmt', 'sys'] },
       { hide: true, l: 'תוכנית ט"ד', s: 'בקידום', links: ['agaf', 'mgmt'] },
       { l: 'יישום והטמעת מערכת KMS', s: 'הטמעה', ic: 'check', links: ['agaf', 'sys'] },
@@ -127,7 +127,7 @@ window.SITE = {
       { l: 'אתר להיכל הזיכרון', s: 'פיתוח', g: 'dev', ic: 'screen', links: ['agaf', 'sys'] },
       { l: 'אזור אישי חדש למשפחות שכולות', s: 'פיתוח', g: 'dev', ic: 'people', links: ['agaf', 'sys'] },
       { l: 'אתר ליחידת המוזיאונים', s: 'פיתוח', g: 'dev', ic: 'image', links: ['agaf', 'sys'] },
-      { l: 'שמירה על רציפות תפקודית', s: 'פיתוח', g: 'dev', ic: 'link', links: ['agaf', 'sys'] }
+      { l: 'טופס הכרה מקוון', s: 'פיתוח', g: 'dev', ic: 'check', links: ['agaf', 'sys'] }
     ]
   },
 

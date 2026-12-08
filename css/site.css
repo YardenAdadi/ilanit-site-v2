@@ -782,3 +782,4 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 @media (max-width:860px){.rmap{grid-template-rows:none;gap:18px}.rm-card{grid-row:auto;grid-template-rows:none}}
 .rm-card header{align-items:flex-start!important}
 .rm-txt{justify-content:center}
+.rm-txt{justify-content:flex-start!important}

@@ -114,12 +114,12 @@ $('#projects').innerHTML = S.projects.map((p, i) => `
       <div class="pbody${p.trio === false ? ' solo' : ''}">
         <div class="pvis">
         ${p.kind === 'roadmap' ? `
-          <div class="rmap">${p.plans.map(pl => `
+          <div class="rmap v">${p.plans.map((pl, pi) => `${pi ? '<div class="rm-link" aria-hidden="true"><span></span></div>' : ''}
             <article class="rm-card">
               <header><span class="rt-hic">${icon(pl.ic)}</span><div><h4>${esc(pl.t)}</h4>${pl.sub ? `<small>${esc(pl.sub)}</small>` : ''}</div></header>
               <p class="rm-lead">${esc(pl.lead)}</p>
               ${pl.intro ? `<p class="rm-intro">${esc(pl.intro)}</p>` : ''}
-              <ol>${pl.steps.map((st, k) => `<li><span class="rm-n">${k + 1}</span><span><b>${esc(st[0])}</b>${st[1] ? `<em>${esc(st[1])}</em>` : ''}</span></li>`).join('')}</ol>
+              <ol>${pl.steps.map((st, k) => `<li><span class="rm-n">${k + 1}</span><span><b>${esc(st[0])}</b>${st[1] ? `<em>${esc(st[1])}</em>` : ''}</span></li>`).join('<i class="rm-arr" aria-hidden="true"></i>')}</ol>
               ${pl.close ? `<p class="rm-close">${esc(pl.close)}</p>` : ''}
             </article>`).join('')}
           </div>` : p.kind === 'dash' ? `

@@ -750,3 +750,20 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .rm-card li em{display:block;font-style:normal;font-size:14px;color:#6e6e73;line-height:1.45;margin-top:2px}
 .rm-close{margin:4px 0 0;font-size:16px;font-weight:800;color:#15707f}
 @media (max-width:860px){.rmap{grid-template-columns:1fr}}
+/* future roadmap: vertical diagram */
+.rmap.v{grid-template-columns:1fr;gap:0;max-width:1120px}
+.rmap.v .rm-card{display:grid;grid-template-columns:300px 1fr;grid-template-areas:"hd steps" "lead steps" "intro steps" "close steps";column-gap:28px;row-gap:10px;align-items:start;padding:24px 28px}
+.rmap.v .rm-card header{grid-area:hd}
+.rmap.v .rm-lead{grid-area:lead;font-size:15.5px}
+.rmap.v .rm-intro{grid-area:intro}
+.rmap.v .rm-close{grid-area:close}
+.rmap.v .rm-card ol{grid-area:steps;flex-direction:row;align-items:stretch;gap:0;align-self:center}
+.rmap.v .rm-card li{flex:1 1 0;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:14px 10px;border:1px solid #dcf0f6}
+.rmap.v .rm-card li b{font-size:15px}
+.rmap.v .rm-card li em{font-size:13px}
+.rm-arr{flex:none;width:22px;align-self:center;height:2px;background:#2bb5ad;position:relative;margin:0 2px}
+.rm-arr::before{content:"";position:absolute;left:-1px;top:-5px;border:6px solid transparent;border-right:8px solid #2bb5ad;border-left:0}
+.rm-link{height:46px;display:flex;justify-content:center;position:relative}
+.rm-link span{width:3px;height:100%;background:repeating-linear-gradient(#2bb5ad 0 6px,transparent 6px 12px)}
+.rm-link::after{content:"";position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);border:8px solid transparent;border-top:10px solid #2bb5ad;border-bottom:0}
+@media (max-width:860px){.rmap.v .rm-card{grid-template-columns:1fr;grid-template-areas:"hd" "lead" "intro" "steps" "close"}.rmap.v .rm-card ol{flex-direction:column}.rm-arr{width:2px;height:16px;margin:2px auto}.rm-arr::before{left:-5px;top:auto;bottom:-1px;border:6px solid transparent;border-top:8px solid #2bb5ad;border-bottom:0}}

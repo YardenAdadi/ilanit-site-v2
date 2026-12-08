@@ -125,7 +125,7 @@ window.SITE = {
       { l: 'ציוד קצה לעובדי השטח', s: 'מענה מהיר', links: ['field', 'agaf'] },
       { l: 'מערכת תיק בית עלמין', s: 'פיתוח', g: 'dev', ic: 'heart', links: ['agaf', 'sys'] },
       { l: 'אתר להיכל הזיכרון', s: 'פיתוח', g: 'dev', ic: 'screen', links: ['agaf', 'sys'] },
-      { l: 'אזור אישי חדש למשפחות שכולות', s: 'פיתוח', g: 'dev', ic: 'people', links: ['agaf', 'sys'] },
+      { l: 'אזור אישי חדש ואפליקציה למשפחות השכולות', s: 'פיתוח', g: 'dev', ic: 'people', links: ['agaf', 'sys'] },
       { l: 'אתר ליחידת המוזיאונים', s: 'פיתוח', g: 'dev', ic: 'image', links: ['agaf', 'sys'] },
       { l: 'טופס הכרה מקוון', s: 'פיתוח', g: 'dev', ic: 'check', links: ['agaf', 'sys'] }
     ]

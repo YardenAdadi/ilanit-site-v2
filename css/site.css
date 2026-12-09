@@ -816,3 +816,6 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .rm-card li b{font-weight:400!important;font-size:17px!important;color:#55606a!important;line-height:1.6}
 .rm-card header{border-bottom:0!important;padding-bottom:4px!important}
 .rm-card ol{padding-inline-start:56px!important}
+.rm-card .rm-n{display:inline-block!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;color:#55606a!important;font-weight:400!important;font-size:17px!important;line-height:1.6}
+.rm-card .rm-n::after{content:"."}
+.rm-card li{gap:6px!important}

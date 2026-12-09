@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<a class="skip" href="#story">דילוג לתוכן</a>
+<a class="skip" href="#projects">דילוג לתוכן</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
   <symbol id="i-bridge" viewBox="0 0 24 24"><path d="M2 17h20M4 17v-4M20 17v-4M2 13c4-6 16-6 20 0M8 17v-5.2M12 17v-6M16 17v-5.2"/></symbol>
@@ -38,10 +38,13 @@
 <header class="nav" id="nav">
   <a class="brand" href="#top">אילנית גלזר</a>
   <ul class="links" id="links">
-    <li><a href="#story">הזהות</a></li>
-    <li><a href="#flagship">פרויקטי דגל</a></li>
-    <li><a href="#today">היום ומחר</a></li>
-    <li><a href="#values">ערכים</a></li>
+    <li><a href="#highlights">רגעים</a></li>
+    <li><a href="#story">המסע</a></li>
+    <li><a href="#dna">ה-DNA</a></li>
+    <li><a href="#projects">פרויקטים</a></li>
+    <li><a href="#beyond">מעבר לתפקיד</a></li>
+    <li><a href="#voices">המלצות</a></li>
+    <li><a href="#vision">חזון</a></li>
   </ul>
   <div class="tools">
     <button class="tbtn" id="bigBtn" aria-pressed="false" title="הגדלת התצוגה להצגה במסך גדול"><svg class="ic"><use href="#i-screen"/></svg><span class="lbl">מסך גדול</span></button>
@@ -53,65 +56,66 @@
 <main id="top">
 <section class="hero" aria-label="פתיחה">
   <img class="avatar" src="img/portrait.jpg" alt="אילנית גלזר" width="230" height="230">
-  <div class="eb" id="pRole"></div>
+  <div class="eb">מנהלת קשרי לקוחות דיגיטל</div>
   <h1 id="pName"></h1>
-  <div class="sub gt" id="pSub"></div>
-  <p class="lead" id="pLead"></p>
-  <div class="ctas"><a class="pillb" href="#story">הזהות</a><a class="pillb" href="#flagship">פרויקטי דגל</a><a class="pillb" href="#today">היום ומחר</a><a class="pillb" href="#values">ערכים</a></div>
+  <div class="sub gt">דיגיטל עם נשמה</div>
+  <div class="ctas"><a class="pillb" href="#projects">פרויקטים</a><a class="pillb" href="#dna">DNA מקצועי</a><a class="pillb" href="#highlights">רגעים מרכזיים</a></div>
+</section>
+
+<section class="hl" id="highlights" aria-label="רגעים מרכזיים">
+  <div class="wrap top"><h2>הרגעים המרכזיים.</h2></div>
+  <div class="wrap"><div class="track" id="track"></div></div>
 </section>
 
 <section class="sec g" id="story">
   <div class="wrap">
-    <div class="head rv"><div class="eb" id="idEb"></div><h2>הסיפור שלי.</h2></div>
-    <div class="story" id="storyCards"></div>
-    <div class="dna dna3">
+    <div class="head rv"><div class="eb">המסע</div><h2>מהקשבה אנושית. <br><span class="gt">לדיגיטל.</span></h2></div>
+    <div class="yrs" role="tablist" aria-label="ציר זמן" id="tl"></div>
+    <div class="tlp" role="tabpanel" id="tlp" aria-live="polite"></div>
+    <blockquote class="quote rv">"הרקע האנושי שלי הוא המצפן המקצועי שלי בעולם הדיגיטל."<cite>אילנית גלזר</cite></blockquote>
+    <div class="phs"><div class="ph"><svg class="ic"><use href="#i-image"/></svg><span><b>תמונה מקצועית של אילנית</b>להשלמה</span></div></div>
+  </div>
+</section>
+
+<section class="sec" id="dna">
+  <div class="wrap">
+    <div class="head rv"><div class="eb">ה-DNA המקצועי</div><h2 class="gt">360°.</h2></div>
+    <div class="dna">
       <div class="ring" id="ring">
         <svg viewBox="0 0 400 400" aria-hidden="true">
           <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bb5ad"/><stop offset="1" stop-color="#7cc8ef"/></linearGradient></defs>
           <circle cx="200" cy="200" r="138" fill="none" stroke="url(#rg)" stroke-width="3"/>
           <g class="spin"><circle cx="200" cy="200" r="178" fill="none" stroke="#c7c7cc" stroke-width="1" stroke-dasharray="2 8"/><circle cx="200" cy="22" r="5" fill="#2bb5ad"/></g>
         </svg>
-        <div class="core"><div>דיגיטל<br>ממוקד אדם</div></div>
+        <div class="core"><div>דיגיטל<br>ממוקד אדם<small>בחרו עוגן</small></div></div>
       </div>
-      <div class="dlist">
-        <div class="dl-eb">ה-DNA המקצועי</div>
-        <h3 class="dl-h">3 עוגנים.</h3>
-        <ul id="dnaList"></ul>
-      </div>
+      <div class="dnap" id="dnap" aria-live="polite"></div>
     </div>
-    <blockquote class="quote rv" id="idQuote"></blockquote>
   </div>
 </section>
 
-<section class="sec" id="flagship">
+<div id="projects"></div>
+
+
+<section class="sec g" id="beyond">
   <div class="wrap">
-    <div class="head rv" id="flHead"></div>
-    <div class="flag" id="flCards"></div>
-    <blockquote class="mgrq rv" id="flQuote"></blockquote>
+    <div class="head rv"><div class="eb">מעבר לתפקיד</div><h2>ערכים. נתינה. <br><span class="gt">קהילה.</span></h2></div>
+    <div class="bento" id="bento"></div>
   </div>
 </section>
 
-<section class="sec g" id="today">
+<section class="sec" id="voices">
   <div class="wrap">
-    <div class="head rv" id="tdHead"></div>
-    <div class="zone"><div class="zl" id="nowLabel"></div><div class="stats" id="nowCards"></div></div>
-    <div class="zone"><div class="zl" id="nextLabel"></div><div class="next" id="nextCards"></div></div>
-  </div>
-</section>
-
-<section class="sec" id="values">
-  <div class="wrap">
-    <div class="head rv" id="vaHead"></div>
-    <div class="vals" id="vaItems"></div>
-    <div class="zl" id="vqLabel"></div>
-    <div class="qrow vq" id="vaQuotes"></div>
+    <div class="head rv"><div class="eb">המלצות</div></div>
+        <div class="qrow" id="qrow"></div>
+    <div class="phs" id="qslots"></div>
   </div>
 </section>
 
 <section class="vision" id="vision">
   <div class="wrap in rv">
-    <p class="closing" id="clLine"></p>
-    <p class="v" id="clVision"></p>
+    <div class="eb">החזון</div>
+    <p class="closing">דיגיטל עם נשמה<b class="gt">מקצוענות שמייצרת אמון.</b></p>
     <div class="sig"><div class="nm">אילנית גלזר</div><div class="rl">מנהלת קשרי לקוחות דיגיטל</div></div>
   </div>
 </section>
@@ -119,8 +123,8 @@
 
 <footer>
   <div class="wrap">
-    <nav aria-label="ניווט תחתון"><a href="#story">הזהות</a><a href="#flagship">פרויקטי דגל</a><a href="#today">היום ומחר</a><a href="#values">ערכים</a><a href="#top">למעלה</a></nav>
-    <div class="fb"><button class="rbtn" id="fsBtn">מסך מלא</button></div>
+    <nav aria-label="ניווט תחתון"><a href="#highlights">רגעים</a><a href="#story">המסע</a><a href="#dna">ה-DNA</a><a href="#projects">פרויקטים</a><a href="#beyond">מעבר לתפקיד</a><a href="#voices">המלצות</a><a href="#vision">חזון</a><a href="#top">למעלה</a></nav>
+    <div class="fb"><button class="rbtn" id="phBtn" aria-pressed="false">הצגת מקומות להשלמת חומרים</button><button class="rbtn" id="fsBtn">מסך מלא</button></div>
     <div style="flex-basis:100%">הוכן לצורך הצגת המועמדות לוועדת המצטיינים.</div>
   </div>
 </footer>

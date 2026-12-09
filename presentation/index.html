@@ -98,13 +98,36 @@ img{display:block;max-width:100%}
 .st b{display:block;font-size:clamp(18px,1.7vw,25px);line-height:1.25}
 .st.fin{background:var(--navy);color:#fff}
 .st.fin .num{background:#fff;color:var(--navy)}
-.big47{font-size:clamp(120px,18vw,280px);font-weight:900;line-height:.8;letter-spacing:-.05em}
+.big47{font-size:clamp(80px,10vw,160px);font-weight:900;line-height:.8;letter-spacing:-.05em}
+.t47{display:flex;align-items:flex-end;gap:clamp(16px,2.4vw,36px);flex-wrap:wrap}
+.law{white-space:nowrap;font-size:clamp(22px,2.4vw,38px);font-weight:700;line-height:1.15;padding-bottom:clamp(6px,1vw,16px)}
 .l47{display:flex;align-items:flex-end;gap:clamp(18px,3vw,48px);flex-wrap:wrap}
 .l47 .h2{padding-bottom:12px}
 .mq{margin-top:clamp(30px,5vh,52px);border-inline-start:5px solid var(--teal);padding:6px 22px}
 .mq p{font-size:clamp(22px,2.2vw,34px);font-weight:700;line-height:1.3}
 .mq cite{display:block;font-style:normal;color:var(--soft);margin-top:6px;font-size:clamp(14px,1.2vw,18px)}
 
+/* routine + future */
+.h2s{font-size:clamp(36px,4.4vw,64px)}
+.subl{font-size:clamp(17px,1.5vw,22px);color:var(--soft);margin-top:12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.8vw,24px);margin-top:clamp(24px,4vh,44px)}
+.col{background:#fff;border:1px solid #d7ecf6;border-radius:26px;padding:clamp(18px,2vw,28px);box-shadow:0 8px 28px rgba(26,111,128,.06)}
+.ch{display:flex;align-items:center;gap:12px;font-weight:800;font-size:clamp(19px,1.7vw,24px);color:#15707f;padding-bottom:14px;border-bottom:1px solid #e4eef2}
+.hic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;flex:none}
+.hic .ic{width:24px;height:24px}
+.li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #eef3f5;font-size:clamp(16px,1.4vw,20px)}
+.li:last-child{border-bottom:0}
+.lic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#e8f6fb;color:var(--tealt);flex:none}
+.lic .ic{width:18px;height:18px}
+.rm{display:flex;flex-direction:column;gap:9px}
+.rm .ch{padding-bottom:14px;margin-bottom:4px}
+.rm .ch small{display:block;font-size:clamp(14px,1.1vw,16px);color:var(--soft);font-weight:400;margin-top:2px}
+.rm .lead{font-weight:600;font-size:clamp(15px,1.25vw,18px);line-height:1.5;padding-top:12px;border-top:1px solid #e4eef2}
+.stp{display:flex;align-items:center;gap:14px;background:#f2f9fb;border-radius:14px;padding:8px 14px}
+.stp .n{width:32px;height:32px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:grid;place-items:center;flex:none}
+.stp b{display:block;font-size:clamp(16px,1.35vw,20px)}
+.stp span{display:block;font-size:clamp(13px,1.05vw,15px);color:var(--soft)}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
 /* 5 heart */
 .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,22px);margin-top:clamp(36px,6vh,60px)}
 .card{background:var(--g);border-radius:28px;padding:clamp(20px,2.2vw,32px);display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(220px,32vh,320px);position:relative;overflow:hidden}
@@ -126,7 +149,7 @@ img{display:block;max-width:100%}
 .next{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:clamp(36px,6vh,64px)}
 .pill{padding:12px 24px;border-radius:99px;border:1px solid rgba(255,255,255,.22);font-size:clamp(16px,1.4vw,20px);color:#d7e6f2}
 .pill b{color:#fff}
-.sig{margin-top:clamp(36px,6vh,60px)}
+.sig{margin-top:clamp(48px,8vh,80px)}
 .sig .nm{font-weight:800;font-size:clamp(22px,2vw,30px)}
 .sig .rl{color:#a9c3d8}
 
@@ -137,6 +160,7 @@ img{display:block;max-width:100%}
 .hint{position:fixed;bottom:14px;inset-inline-start:16px;font-size:12px;color:var(--soft);z-index:40;opacity:.8}
 
 @media(max-width:860px){
+ .law{white-space:normal}
  .split{grid-template-columns:1fr}.plaque{max-height:42vh}
  .flow,.bento{grid-template-columns:1fr 1fr}
  .yrs{grid-template-columns:1fr;gap:18px}.arr{transform:rotate(-90deg);justify-self:center}
@@ -157,6 +181,10 @@ img{display:block;max-width:100%}
 <symbol id="i-run" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m6 21 3.5-6 3 2.5V22M8 11l3-3.5 4 2 2.5 3.5H20M11 7.5 9.5 14"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-bridge" viewBox="0 0 24 24"><path d="M2 17h20M4 17v-4M20 17v-4M2 13c4-6 16-6 20 0M8 17v-5.2M12 17v-6M16 17v-5.2"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3z"/></symbol>
 <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
 <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
 <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/></symbol>
@@ -226,18 +254,64 @@ img{display:block;max-width:100%}
 <!-- 4 -->
 <section class="scr g" id="s4" data-label="תיקון 47" data-note="כשתי דקות. חקיקה היסטורית עם לוחות זמנים קפדניים: זכויות ליתומים, לאלמנות ולהורים. תכללתי צוותים משולבים, ביצענו התאמות במערכות המידע והטמענו אוטומציות לחלק מההטבות. הציטוט המלא של אריה מועלם: &quot;התאמות המערכת אפשרו את העברת התשלומים לאוכלוסיית היתומים באופן מדויק, אחראי ובמועד – יעד רגיש ומהותי ממעלה ראשונה.&quot; להדגיש: מאחורי כל שורה במערכת יש משפחה.">
 <div class="in">
-<div class="eb rv">אחריות תחת לחץ · חוק היתומים</div>
+<div class="eb rv">אחריות תחת לחץ · מחקיקה, למימוש ומתן זכויות.</div>
 <div class="l47">
-<div class="big47 gt rv d1">47</div>
-<h2 class="h2 rv d2">מחוק, <span class="gt">לזכויות.</span></h2>
+<div class="rv d1 t47"><div class="big47 gt">תיקון 47</div><div class="law">לחוק משפחות חיילים שנספו במערכה</div></div>
 </div>
 <div class="flow">
-<div class="st rv d2"><div class="num">1</div><b>החוק עובר</b></div>
-<div class="st rv d3"><div class="num">2</div><b>צוותים משולבים</b></div>
-<div class="st rv d4"><div class="num">3</div><b>התאמת המערכות</b></div>
-<div class="st fin rv d5"><div class="num">4</div><b>התשלומים הגיעו. בזמן.</b></div>
+<div class="st rv d2"><div class="num">1</div><b>כניסת החוק לתוקף</b></div>
+<div class="st rv d3"><div class="num">2</div><b>היערכות ותכנון</b></div>
+<div class="st rv d4"><div class="num">3</div><b>יישום במערכות המידע</b></div>
+<div class="st fin rv d5"><div class="num">4</div><b>העברת התשלומים במועד</b></div>
 </div>
 <div class="mq rv d5"><p>"מדויק, אחראי ובמועד."</p><cite>אריה מועלם, ראש אגף משפחות, הנצחה ומורשת</cite></div>
+</div>
+</section>
+
+<!-- routine -->
+<section class="scr g" id="s4b" data-label="שגרה" data-note="כדקה וחצי. העשייה השוטפת: ממשקים, תפעול ומענה לשטח לצד פיתוח מערכות לאגף. לבחור דוגמה אחת או שתיים, למשל הממשק מול צה״ל לשמירה על רציפות תפקודית, או האזור האישי והאפליקציה למשפחות השכולות.">
+<div class="in">
+<div class="eb rv center">שגרה ושוטף</div>
+<h2 class="h2 h2s rv d1 center">עשייה שוטפת, <span class="gt">מענה רציף לאגף.</span></h2>
+<p class="subl rv d1 center">ממשקים, תפעול, פיתוח מערכות ומענה שוטף לאגף ולשטח.</p>
+<div class="cols">
+<div class="col rv d2"><div class="ch"><span class="hic"><svg class="ic"><use href="#i-people"/></svg></span>ממשקים, תפעול ומענה לשטח</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-link"/></svg></span>שמירה על הרציפות התפקודית</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-bridge"/></svg></span>ממשק וסנכרון מידע מול צה״ל (מערכת נפגעים), מובמנט, Ask Once ועוד</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-screen"/></svg></span>דשבורדים ניהוליים</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-check"/></svg></span>יישום והטמעת מערכת KMS</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-hands"/></svg></span>ציוד קצה לעובדי השטח</div>
+</div>
+<div class="col rv d3"><div class="ch"><span class="hic"><svg class="ic"><use href="#i-spark"/></svg></span>פיתוח מערכות לאגף</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-shield"/></svg></span>מערכת תיק בית עלמין</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-screen"/></svg></span>אתר להיכל הזיכרון</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-people"/></svg></span>אזור אישי חדש ואפליקציה למשפחות השכולות</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-image"/></svg></span>אתר ליחידת המוזיאונים</div>
+<div class="li"><span class="lic"><svg class="ic"><use href="#i-check"/></svg></span>טופס הכרה מקוון</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- future -->
+<section class="scr" id="s4c" data-label="עתיד" data-note="כדקה וחצי. מה הלאה: מערכת חלופית לשמ״ש, שתאחד את הנכסים הדיגיטליים של האגף למערכת אחת ותחסוך לעובד את המעבר בין מערכות. ומערכת גש״ר (גישה, שקיפות, רציפות), שתחליף בירוקרטיה מרובת אישורים בשיתוף פעולה ותשמור על הידע הארגוני.">
+<div class="in">
+<div class="eb rv center">בתכנון עתידי</div>
+<h2 class="h2 h2s rv d1 center">קדמה טכנולוגית, <span class="gt">פיתוחים עתידיים.</span></h2>
+<div class="cols">
+<div class="col rm rv d2"><div class="ch"><span class="hic"><svg class="ic"><use href="#i-screen"/></svg></span><div>מערכת חלופית למערכת שמ״ש<small>הפיכת אתגרים ותהליכים מורכבים לתהליכים יעילים, פשוטים ומדויקים</small></div></div>
+<div class="stp"><span class="n">1</span><div><b>בחינת הנכסים הדיגיטליים של האגף</b></div></div>
+<div class="stp"><span class="n">2</span><div><b>מיפוי תהליכים</b></div></div>
+<div class="stp"><span class="n">3</span><div><b>הסרת חסמים</b></div></div>
+<div class="stp"><span class="n">4</span><div><b>תכנון מחדש</b></div></div>
+</div>
+<div class="col rm rv d3"><div class="ch"><span class="hic"><svg class="ic"><use href="#i-bridge"/></svg></span><div>מערכת גש״ר<small>פלטפורמה לניהול תהליך</small></div></div>
+<div class="stp"><span class="n">1</span><div><b>ניהול תהליכים מורכבים</b></div></div>
+<div class="stp"><span class="n">2</span><div><b>ניהול בירוקרטיה מרובת אישורים</b></div></div>
+<div class="stp"><span class="n">3</span><div><b>תיאום בין מספר אגפים</b></div></div>
+<div class="stp"><span class="n">4</span><div><b>שימור ידע ארגוני</b></div></div>
+</div>
+</div>
 </div>
 </section>
 
@@ -249,19 +323,18 @@ img{display:block;max-width:100%}
 <div class="bento">
 <div class="card rv d2"><svg class="ic"><use href="#i-people"/></svg><div><div class="n"><span class="cnt" data-to="400">400</span>+</div><div class="l">משתמשים בשטח ובמטה</div></div></div>
 <div class="card hot rv d3"><svg class="ic"><use href="#i-bolt"/></svg><div><div class="n">בין הראשונות</div><div class="l">להגיע למשרד בחירום<br>מבצע "עם כלביא"</div></div></div>
-<div class="card teal rv d4"><svg class="ic"><use href="#i-hands"/></svg><div><div class="n"><span class="cnt" data-to="8">8</span></div><div class="l">שנות התנדבות בקהילה</div></div></div>
-<div class="card rv d5"><svg class="ic"><use href="#i-link"/></svg><div><div class="n" style="font-size:clamp(40px,4.2vw,68px)">ממשקים</div><div class="l">מול צה״ל וביטוח לאומי<br>לרציפות תפקודית</div></div></div>
+<div class="card rv d4"><svg class="ic"><use href="#i-link"/></svg><div><div class="n" style="font-size:clamp(26px,2.5vw,40px);line-height:1.15">חיבור בין צרכים שונים לפתרון משותף</div><div class="l">מול צה״ל וביטוח לאומי<br>לרציפות תפקודית</div></div></div>
+<div class="card teal rv d5"><svg class="ic"><use href="#i-hands"/></svg><div><div class="n"><span class="cnt" data-to="8">8</span></div><div class="l">שנות התנדבות בקהילה</div></div></div>
 </div>
 </div>
 </section>
 
 <!-- 6 -->
-<section class="scr vision" id="s6" data-label="חזון" data-note="כדקה. לסכם למה כדאי לבחור בך: &quot;התפקיד שלי היום אינו טכני בלבד. אני שותפה שעוזרת להוביל את האגף קדימה.&quot; במשפט אחד מה הלאה: מערכת חלופית לשמ״ש שתאחד מערכות, ומערכת גש״ר לגישה, שקיפות ורציפות. לסיים: &quot;אני רוצה להמשיך להוביל טרנספורמציה דיגיטלית שרואה קודם כול את האדם, למען המשפחות השכולות. תודה.&quot;">
+<section class="scr vision" id="s6" data-label="חזון" data-note="כדקה. לסכם למה כדאי לבחור בך: &quot;התפקיד שלי היום אינו טכני בלבד. אני שותפה שעוזרת להוביל את האגף קדימה.&quot; לסיים: &quot;אני רוצה להמשיך להוביל טרנספורמציה דיגיטלית שרואה קודם כול את האדם, למען המשפחות השכולות. תודה.&quot;">
 <div class="in">
 <div class="eb rv">למה אני</div>
 <div class="l1 rv d1">דיגיטל עם נשמה.</div>
 <div class="l2 gt rv d2">מקצוענות שמייצרת אמון.</div>
-<div class="next rv d3"><span class="pill">הצעד הבא: <b>מערכת חלופית לשמ״ש</b></span><span class="pill"><b>מערכת גש״ר</b> · גישה, שקיפות, רציפות</span></div>
 <div class="sig rv d4"><div class="nm">אילנית גלזר</div><div class="rl">מנהלת קשרי לקוחות דיגיטל</div></div>
 </div>
 </section>

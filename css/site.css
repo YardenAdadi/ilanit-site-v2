@@ -803,3 +803,9 @@ h1,h2,h3,h4,h5,h6,.eb,.sub,.brand,.qmain,.closing,.card .n,.card .y,.card .k,.gc
 .tlp ul{margin-top:4px}
 .dnap .lead2{margin-bottom:0}
 .tile{justify-content:flex-end}
+
+/* future plans: larger system titles, sub-items in regular weight */
+.rm-card header h4{font-size:clamp(26px,2.4vw,32px)!important;line-height:1.15}
+.rm-card header .rt-hic{width:44px;height:44px;border-radius:12px}
+.rm-card header .rt-hic .ic{width:24px;height:24px}
+.rm-card li b{font-weight:400!important;font-size:16.5px}
